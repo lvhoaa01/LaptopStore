@@ -1,0 +1,29 @@
+﻿@model IEnumerable<QLBH_LeVanHoa1_65131052.ViewModels.ThuocTinhVM>
+
+@{
+    var selectedValues = Context.Request.Query["thuoctinh"].ToString().Split(',').ToList();
+}
+
+@foreach (var tt in Model)
+{
+    <div class="col-lg-12 mb-3">
+        <h5 class="mb-2 fw-bold text-dark">@tt.TenTT</h5>
+
+        @foreach (var val in tt.GiaTri)
+        {
+            // Tạo ID an toàn bằng cách băm nhỏ hoặc dùng GetHashCode,
+            // ở đây mình dùng index đơn giản kết hợp mã
+            var uniqueId = "tt_" + tt.MaTT + "_" + val.GetHashCode();
+
+            <div class="form-check mb-1">
+                <input type="checkbox" class="form-check-input"
+                       id="@uniqueId"
+                       name="thuoctinh"
+                       value="@val"
+                       @(selectedValues.Contains(val) ? "checked" : "")>
+
+                <label for="@uniqueId" class="form-check-label"> @val</label>
+            </div>
+        }
+    </div>
+}

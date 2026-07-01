@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "mssql1": {
+      "restored": true,
+      "restoreTime": "2026-01-07T02:26:33.8485438Z"
+    },
+    "secrets1": {
+      "restored": true,
+      "restoreTime": "2026-01-07T02:26:29.599918Z"
+    }
+  },
+  "parameters": {}
+}

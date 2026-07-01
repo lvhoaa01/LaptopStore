@@ -1,0 +1,120 @@
+﻿@model QLBH_LeVanHoa1_65131052.ViewModels.CheckoutVM
+@using QLBH_LeVanHoa1_65131052.Helpers
+@{
+    ViewData["Title"] = "Thanh toán";
+    Layout = "_LayoutCustomer";
+    var cart = Context.Session.Get<List<QLBH_LeVanHoa1_65131052.ViewModels.GioHangItem>>("GioHang");
+}
+
+<div class="container-fluid page-header py-5">
+    <h1 class="text-center text-white display-6">Thanh toán</h1>
+    <ol class="breadcrumb justify-content-center mb-0">
+        <li class="breadcrumb-item"><a href="/">Trang chủ</a></li>
+        <li class="breadcrumb-item active text-white">Thanh toán</li>
+    </ol>
+</div>
+
+<div class="container-fluid py-5">
+    <div class="container py-5">
+        <h1 class="mb-4">Thông tin giao hàng</h1>
+        <form asp-action="Checkout" method="post">
+            <div class="row g-5">
+                <div class="col-md-12 col-lg-6 col-xl-7">
+                    <div class="row">
+                        <div class="col-md-12 col-lg-12">
+                            <div class="form-item w-100">
+                                <label class="form-label my-3">Người nhận hàng<sup>*</sup></label>
+                                <input asp-for="HoTen" class="form-control">
+                                <span asp-validation-for="HoTen" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="col-md-12 col-lg-12">
+                            <div class="form-item w-100">
+                                <label class="form-label my-3">Địa chỉ giao hàng <sup>*</sup></label>
+                                <input asp-for="DiaChi" class="form-control" placeholder="Số nhà, đường, phường, quận...">
+                                <span asp-validation-for="DiaChi" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="form-item w-100">
+                                <label class="form-label my-3">Phương thức thanh toán</label>
+
+                                <div class="form-check my-2">
+                                    <input type="radio" class="form-check-input" id="pttt-1" name="MaPTTT" value="1" checked>
+                                    <label class="form-check-label" for="pttt-1">Thanh toán tiền mặt (COD)</label>
+                                </div>
+
+                                <div class="form-check my-2">
+                                    <input type="radio" class="form-check-input" id="pttt-2" name="MaPTTT" value="2">
+                                    <label class="form-check-label" for="pttt-2">Chuyển khoản ngân hàng</label>
+                                </div>
+
+                                <div class="form-check my-2">
+                                    <input type="radio" class="form-check-input" id="pttt-3" name="MaPTTT" value="3">
+                                    <label class="form-check-label" for="pttt-3">Ví điện tử Momo</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12 col-lg-12">
+                            <div class="form-item w-100">
+                                <label class="form-label my-3">Điện thoại <sup>*</sup></label>
+                                <input asp-for="DienThoai" class="form-control">
+                                <span asp-validation-for="DienThoai" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="col-md-12 col-lg-12">
+                            <div class="form-item w-100">
+                                <label class="form-label my-3">Ghi chú đơn hàng</label>
+                                <textarea asp-for="GhiChu" class="form-control" spellcheck="false" cols="30" rows="5" placeholder="Ghi chú về đơn hàng (Ví dụ: Giao giờ hành chính)"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12 col-lg-6 col-xl-5">
+                    <div class="table-responsive">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Sản phẩm</th>
+                                    <th scope="col">Tên</th>
+                                    <th scope="col">Tiền</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in cart)
+                                {
+                                    <tr>
+                                        <th scope="row">
+                                            <div class="d-flex align-items-center mt-2">
+                                                <img src="~/Hinh/HangHoa/@item.Hinh" class="img-fluid rounded-circle" style="width: 50px; height: 50px;" alt="">
+                                            </div>
+                                        </th>
+                                        <td class="py-5">@item.TenHH</td>
+                                        <td class="py-5">@item.ThanhTien.ToString("N0") đ</td>
+                                    </tr>
+                                }
+                                <tr>
+                                    <th scope="row"></th>
+                                    <td class="py-5"></td>
+                                    <td class="py-5">
+                                        <p class="mb-0 text-dark py-3">Tổng cộng</p>
+                                    </td>
+                                    <td class="py-5">
+                                        <div class="py-3 border-bottom border-top">
+                                            <p class="mb-0 text-dark text-danger fw-bold">@cart.Sum(p => p.ThanhTien).ToString("N0") đ</p>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="row g-4 text-center align-items-center justify-content-center pt-4">
+                        <button type="submit" class="btn btn-primary border-secondary py-3 px-4 text-uppercase w-100 text-white">ĐẶT HÀNG</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

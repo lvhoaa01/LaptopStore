@@ -1,0 +1,84 @@
+﻿@model IEnumerable<dynamic>
+@{
+    var order = ViewBag.Order;
+    ViewData["Title"] = "Chi tiết đơn hàng " + order.MaDBH;
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+    double tongTienHang = 0;
+}
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">Thông tin khách hàng</h6>
+            </div>
+            <div class="card-body">
+                <p><strong>Người nhận:</strong> @order.TenNguoiNhan</p>
+                <p><strong>SĐT:</strong> @order.SoDienThoaiNhan</p>
+                <p><strong>Địa chỉ:</strong> @order.DiaChiGiao</p>
+                <p><strong>Ghi chú:</strong> @order.GhiChu</p>
+                <hr />
+                <form asp-action="UpdateStatus" method="post">
+                    <input type="hidden" name="id" value="@order.MaDBH" />
+                    <label>Cập nhật trạng thái:</label>
+                    <select name="trangThai" class="form-control mb-2">
+                        <option value="0" selected="@(order.MaTTBan == 0)">Đơn hàng mới</option>
+                        <option value="1" selected="@(order.MaTTBan == 1)">Đã xác nhận</option>
+                        <option value="2" selected="@(order.MaTTBan == 2)">Đang giao hàng</option>
+                        <option value="3" selected="@(order.MaTTBan == 3)">Giao thành công</option>
+                        <option value="-1" selected="@(order.MaTTBan == -1)">Hủy đơn</option>
+                    </select>
+                    <button type="submit" class="btn btn-primary w-100">Cập nhật</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">Chi tiết sản phẩm</h6>
+            </div>
+            <div class="card-body">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Đơn giá</th>
+                            <th>Số lượng</th>
+                            <th>Thành tiền</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            double thanhTien = (double)item.DGB * (int)item.SLB;
+                            tongTienHang += thanhTien;
+                            <tr>
+                                <td>@item.TenSP</td>
+                                <td>@item.DGB.ToString("N0")</td>
+                                <td>@item.SLB</td>
+                                <td>@thanhTien.ToString("N0")</td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" class="text-right font-weight-bold">Tổng tiền hàng:</td>
+                            <td class="font-weight-bold">@tongTienHang.ToString("N0") đ</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" class="text-right">Phí vận chuyển:</td>
+                            <td>@order.PhiVanChuyen.ToString("N0") đ</td>
+                        </tr>
+                        <tr class="text-danger h5">
+                            <td colspan="3" class="text-right font-weight-bold">TỔNG CỘNG:</td>
+                            <td class="font-weight-bold">@((tongTienHang + (double)order.PhiVanChuyen).ToString("N0")) đ</td>
+                        </tr>
+                    </tfoot>
+                </table>
+                <a href="/Admin/DonHang" class="btn btn-secondary">Quay lại danh sách</a>
+            </div>
+        </div>
+    </div>
+</div>

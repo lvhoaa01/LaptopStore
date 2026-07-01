@@ -1,0 +1,1213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QLBH_LeVanHoa1_65131052\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\_danhsachhanghoa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\_danhsachhanghoa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\_copyright.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\_copyright.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\_layoutcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\_layoutcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\khachhang\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\khachhang\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\khachhangvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\khachhangvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\khachhang\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\khachhang\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\khachhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\khachhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\dal\\khachhangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\dal\\khachhangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\donhang\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\donhang\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\donhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\donhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\dal\\donhangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\dal\\donhangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\helpers\\mysessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\helpers\\mysessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\components\\cartwidget\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\components\\cartwidget\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewcomponents\\cartwidgetviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewcomponents\\cartwidgetviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\giohangvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\giohangvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\dal\\hanghoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\dal\\hanghoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\controllers\\hanghoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\controllers\\hanghoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\dal\\thuoctinhrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\dal\\thuoctinhrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\components\\menuthuoctinh\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\components\\menuthuoctinh\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\dal\\loaisprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\dal\\loaisprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewcomponents\\menuloaiviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewcomponents\\menuloaiviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewcomponents\\menuthuoctinhviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewcomponents\\menuthuoctinhviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\thuoctinhvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\thuoctinhvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\hanghoa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\hanghoa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\components\\menuloai\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\components\\menuloai\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\dal\\nhanvienrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\dal\\nhanvienrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\hanghoavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\hanghoavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\hanghoa\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\hanghoa\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\sanpham\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\sanpham\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\helpers\\myutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\helpers\\myutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\sanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\sanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\areas\\admin\\views\\sanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\areas\\admin\\views\\sanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\components\\cart\\cartpanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\components\\cart\\cartpanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\shared\\_timkiempanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\shared\\_timkiempanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\menuloaivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\menuloaivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewmodels\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewmodels\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\viewcomponents\\cartviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\viewcomponents\\cartviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\helpers\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\helpers\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\hanghoa\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\hanghoa\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\hanghoa\\productitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\hanghoa\\productitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|d:\\qlbh_levanhoa1_65131052\\qlbh_levanhoa1_65131052\\helpers\\dataencryptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D09D40-5508-400B-AED8-4D4E172DF79B}|QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052.csproj|solutionrelative:qlbh_levanhoa1_65131052\\helpers\\dataencryptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_LayoutCustomer.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "ViewState": "AgIAALYAAAAAAAAAAAAAAC0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:46:44.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Copyright.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Copyright.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Copyright.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Copyright.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Copyright.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:01:28.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_DanhSachHangHoa.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_DanhSachHangHoa.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_DanhSachHangHoa.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_DanhSachHangHoa.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_DanhSachHangHoa.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:57:58.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Program.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Program.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Program.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:44:05.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T09:24:06.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAUwDQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:13:09.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:38:22.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:38:02.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Create.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Create.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Create.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T05:33:32.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\KhachHangController.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAUwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:20:44.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "KhachHangRepository.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\KhachHangRepository.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\DAL\\KhachHangRepository.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\KhachHangRepository.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\DAL\\KhachHangRepository.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAUwFsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:36:36.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DonHangController.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:18:17.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KhachHangVM.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\KhachHangVM.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\KhachHangVM.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\KhachHangVM.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\KhachHangVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:31:25.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Edit.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Edit.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Edit.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwFAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T05:33:59.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Index.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Index.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\KhachHang\\Index.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T05:23:18.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T05:18:56.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\DonHang\\Detail.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\DonHang\\Detail.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\DonHang\\Detail.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\DonHang\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T05:19:39.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Controllers\\CartController.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAAIsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:49:55.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DonHangRepository.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\DonHangRepository.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\DAL\\DonHangRepository.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\DonHangRepository.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\DAL\\DonHangRepository.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAcwF8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T03:02:41.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAowDgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T03:04:27.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CheckoutVM.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\CheckoutVM.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\CheckoutVM.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\CheckoutVM.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\CheckoutVM.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T03:01:59.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Cart\\Success.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Cart\\Success.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Cart\\Success.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Cart\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T03:04:52.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CartWidgetViewComponent.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewComponents\\CartWidgetViewComponent.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewComponents\\CartWidgetViewComponent.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewComponents\\CartWidgetViewComponent.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewComponents\\CartWidgetViewComponent.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:52:02.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\CartWidget\\Default.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\CartWidget\\Default.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\CartWidget\\Default.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\CartWidget\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T02:52:44.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MySessionExtensions.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\MySessionExtensions.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Helpers\\MySessionExtensions.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\MySessionExtensions.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Helpers\\MySessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:48:56.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAGgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T02:51:30.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GioHangVM.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\GioHangVM.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\GioHangVM.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\GioHangVM.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\GioHangVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:49:21.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HangHoaRepository.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\HangHoaRepository.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\DAL\\HangHoaRepository.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\HangHoaRepository.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\DAL\\HangHoaRepository.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAANwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:35:59.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HangHoaController.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Controllers\\HangHoaController.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Controllers\\HangHoaController.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Controllers\\HangHoaController.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Controllers\\HangHoaController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:37:16.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Models\\SanPham.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Models\\SanPham.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T03:04:19.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\MenuThuocTinh\\Default.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\MenuThuocTinh\\Default.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\MenuThuocTinh\\Default.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\MenuThuocTinh\\Default.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T02:11:41.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ThuocTinhRepository.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\ThuocTinhRepository.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\DAL\\ThuocTinhRepository.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\ThuocTinhRepository.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\DAL\\ThuocTinhRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:10:29.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LoaiSpRepository.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\LoaiSpRepository.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\DAL\\LoaiSpRepository.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\LoaiSpRepository.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\DAL\\LoaiSpRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:36:20.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MenuLoaiViewComponent.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewComponents\\MenuLoaiViewComponent.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewComponents\\MenuLoaiViewComponent.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewComponents\\MenuLoaiViewComponent.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewComponents\\MenuLoaiViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:38:31.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MenuThuocTinhViewComponent.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewComponents\\MenuThuocTinhViewComponent.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewComponents\\MenuThuocTinhViewComponent.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewComponents\\MenuThuocTinhViewComponent.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewComponents\\MenuThuocTinhViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:10:58.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ThuocTinhVM.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\ThuocTinhVM.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\ThuocTinhVM.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\ThuocTinhVM.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\ThuocTinhVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:10:00.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\KhachHang\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\KhachHang\\DangNhap.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\KhachHang\\DangNhap.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\KhachHang\\DangNhap.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T09:25:22.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\MenuLoai\\Default.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\MenuLoai\\Default.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\MenuLoai\\Default.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\MenuLoai\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:47:30.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Index.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Index.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:42:59.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Models\\NhanVien.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Models\\NhanVien.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Models\\NhanVien.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Models\\NhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:12:40.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "NhanVienRepository.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\NhanVienRepository.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\DAL\\NhanVienRepository.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\DAL\\NhanVienRepository.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\DAL\\NhanVienRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:13:54.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Controllers\\KhachHangController.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAkwEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:15:11.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:51:07.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\LoginVM.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:19:45.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "HangHoaVM.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\HangHoaVM.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\HangHoaVM.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\HangHoaVM.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\HangHoaVM.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAywBMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:33:53.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Detail.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Detail.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Detail.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Detail.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwB8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:24:32.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Detail.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Detail.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Detail.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Detail.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:43:21.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MyUtil.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\MyUtil.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Helpers\\MyUtil.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\MyUtil.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Helpers\\MyUtil.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:33:12.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAkwHAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T03:07:48.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwEYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:08:25.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:08:42.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T03:09:03.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-07T03:06:36.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:46:49.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Footer.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Footer.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_Footer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:47:08.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:53:18.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\appsettings.Development.json",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\appsettings.Development.json",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-07T02:55:14.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\appsettings.json",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\appsettings.json",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\appsettings.json",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-07T02:27:23.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CartPanel.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\Cart\\CartPanel.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\Cart\\CartPanel.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\Cart\\CartPanel.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\Components\\Cart\\CartPanel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:47:18.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:49:07.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "_TimKiemPanel.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_TimKiemPanel.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_TimKiemPanel.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\Shared\\_TimKiemPanel.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\Shared\\_TimKiemPanel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:46:51.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA3wCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:35:30.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "MenuLoaiVM.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\MenuLoaiVM.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\MenuLoaiVM.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\MenuLoaiVM.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\MenuLoaiVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:34:17.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\CartItem.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewModels\\CartItem.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewModels\\CartItem.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewModels\\CartItem.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAywBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:35:02.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CartViewComponent.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewComponents\\CartViewComponent.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\ViewComponents\\CartViewComponent.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\ViewComponents\\CartViewComponent.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\ViewComponents\\CartViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:38:52.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Models\\KhachHang.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Models\\KhachHang.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Models\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:45:37.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:46:56.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Search.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Search.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Search.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:43:43.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ProductItem.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\ProductItem.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\ProductItem.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\ProductItem.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\HangHoa\\ProductItem.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:43:38.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Helpers\\AutoMapperProfile.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\AutoMapperProfile.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Helpers\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:32:48.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T02:43:17.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "MySetting.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\MySetting.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Helpers\\MySetting.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\MySetting.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Helpers\\MySetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:33:08.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DataEncryptionExtensions.cs",
+              "DocumentMoniker": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\DataEncryptionExtensions.cs",
+              "RelativeDocumentMoniker": "QLBH_LeVanHoa1_65131052\\Helpers\\DataEncryptionExtensions.cs",
+              "ToolTip": "D:\\QLBH_LeVanHoa1_65131052\\QLBH_LeVanHoa1_65131052\\Helpers\\DataEncryptionExtensions.cs",
+              "RelativeToolTip": "QLBH_LeVanHoa1_65131052\\Helpers\\DataEncryptionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:33:01.054Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

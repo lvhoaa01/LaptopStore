@@ -1,0 +1,69 @@
+﻿@model IEnumerable<QLBH_LeVanHoa1_65131052.ViewModels.KhachHangVM>
+@{
+    ViewData["Title"] = "Quản lý Khách hàng";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<div class="card shadow mb-4">
+    <div class="card-header py-3 d-flex justify-content-between align-items-center">
+        <h6 class="m-0 font-weight-bold text-primary">Danh sách Khách Hàng</h6>
+        <a href="/Admin/KhachHang/Create" class="btn btn-success btn-sm"><i class="fas fa-plus"></i> Thêm mới</a>
+    </div>
+
+    <div class="card-body">
+        <form asp-action="Index" method="get" class="mb-4 input-group">
+            <input type="text" name="search" class="form-control" placeholder="Tìm theo tên..." value="@ViewBag.Search">
+            <div class="input-group-append">
+                <button class="btn btn-primary" type="submit"><i class="fas fa-search"></i></button>
+            </div>
+        </form>
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover" width="100%" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Hình</th>
+                        <th>Họ tên</th>
+                        <th>Liên hệ</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td class="text-center">
+                                <img src="~/Hinh/KhachHang/@item.AnhKH" style="width: 50px; height: 50px; object-fit: cover; border-radius:50%"
+                                     onerror="this.src='/img/user-default.png'" />
+                            </td>
+                            <td>
+                                <b>@item.TenKH</b><br>
+                                <small>@item.MaKH</small>
+                            </td>
+                            <td>
+                                Phone: @item.DienThoaiKH <br>
+                                Email: @item.EmailKH
+                            </td>
+                            <td>
+                                @if (item.HieuLuc)
+                                {
+                                    <span class="badge badge-success">Hoạt động</span>
+                                }
+                                else
+                                {
+
+                                    <span class="badge badge-danger">Đã khóa</span>
+                                }
+                            </td>
+                            <td>
+                                <a href="/Admin/KhachHang/Edit/@item.MaKH" class="btn btn-primary btn-sm"><i class="fas fa-edit"></i></a>
+                                <a href="/Admin/KhachHang/Delete/@item.MaKH" class="btn btn-danger btn-sm" onclick="return confirm('Xóa khách hàng này?')"><i class="fas fa-trash"></i></a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,60 @@
+﻿@model QLBH_LeVanHoa1_65131052.Models.SanPham
+@{
+    ViewData["Title"] = "Thêm sản phẩm";
+    Layout = "_LayoutAdmin";
+}
+
+<div class="card card-custom p-4">
+    <h3 class="text-primary fw-bold mb-4">Thêm Sản Phẩm Mới</h3>
+
+    <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+    <form asp-action="Create" method="post" enctype="multipart/form-data">
+        <div class="row g-4">
+            <div class="col-md-8">
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Tên sản phẩm <span class="text-danger">*</span></label>
+                    <input asp-for="TenSP" class="form-control rounded-pill border-secondary" required />
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Giá bán <span class="text-danger">*</span></label>
+                        <input asp-for="GiaBan" class="form-control rounded-pill border-secondary" type="number" required />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Giảm giá (%)</label>
+                        <input asp-for="GiamGia" class="form-control rounded-pill border-secondary" type="number" value="0" />
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Mô tả ngắn</label>
+                    <textarea asp-for="MoTaNgan" class="form-control rounded border-secondary" rows="3"></textarea>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="bg-light p-3 rounded mb-3">
+                    <label class="form-label fw-bold text-muted">Cấu hình sản phẩm</label>
+                    <select asp-for="MaLoai" asp-items="ViewBag.LoaiSP" class="form-select rounded-pill mb-2 border-secondary"></select>
+                    <select asp-for="MaNCC" asp-items="ViewBag.NhaCC" class="form-select rounded-pill mb-2 border-secondary"></select>
+                    <select asp-for="MaHSX" asp-items="ViewBag.HangSX" class="form-select rounded-pill mb-2 border-secondary"></select>
+                    <select asp-for="MaDVT" asp-items="ViewBag.DonViTinh" class="form-select rounded-pill mb-2 border-secondary"></select>
+                    <select asp-for="MaTTSP" asp-items="ViewBag.TrangThai" class="form-select rounded-pill border-secondary"></select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Hình ảnh</label>
+                    <input type="file" name="Hinh" class="form-control rounded-pill border-secondary" />
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <button type="submit" class="btn btn-primary rounded-pill px-5 py-2 text-white fw-bold">
+                <i class="fas fa-save me-2"></i> LƯU SẢN PHẨM
+            </button>
+            <a asp-action="Index" class="btn btn-secondary rounded-pill px-4 ms-2">Hủy bỏ</a>
+        </div>
+    </form>
+</div>

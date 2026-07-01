@@ -1,0 +1,71 @@
+﻿@model IEnumerable<QLBH_LeVanHoa1_65131052.ViewModels.HangHoaVM>
+@{
+    ViewData["Title"] = "Quản lý Sản phẩm";
+    Layout = "_LayoutAdmin";
+}
+
+<div class="card card-custom p-4">
+    <h3 class="text-primary fw-bold mb-3">Danh sách Sản phẩm</h3>
+
+    @if (TempData["Message"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="fas fa-check-circle me-2"></i> @TempData["Message"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <form method="get" asp-action="Index" class="d-flex w-50">
+            <input type="text" name="search" value="@ViewBag.Search" class="form-control rounded-pill border-secondary me-2" placeholder="Nhập tên sản phẩm...">
+            <button type="submit" class="btn btn-primary rounded-pill px-4 text-white"><i class="fas fa-search"></i></button>
+        </form>
+
+        <a asp-action="Create" class="btn btn-primary rounded-pill px-4 py-2 text-white fw-bold">
+            <i class="fas fa-plus me-2"></i> Thêm mới
+        </a>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="bg-light text-secondary">
+                <tr>
+                    <th>Hình</th>
+                    <th>Tên sản phẩm</th>
+                    <th>Giá bán</th>
+                    <th>Loại</th>
+                    <th class="text-end" style="min-width: 150px;">Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>
+                            <img src="~/Hinh/HangHoa/@item.Hinh" class="rounded-circle border shadow-sm" style="width: 50px; height: 50px; object-fit: cover;" onerror="this.src='/img/no-image.png'" />
+                        </td>
+                        <td class="fw-bold">@item.TenHH</td>
+                        <td class="text-danger fw-bold">@item.DonGia.ToString("N0") đ</td>
+                        <td><span class="badge bg-info text-dark rounded-pill">@item.TenLoai</span></td>
+                        <td class="text-end">
+                            <a asp-action="Detail" asp-route-id="@item.MaHh" class="btn btn-sm btn-info text-white rounded-circle" title="Xem chi tiết">
+                                <i class="fas fa-eye"></i>
+                            </a>
+
+                            <a asp-action="Edit" asp-route-id="@item.MaHh" class="btn btn-sm btn-warning text-white rounded-circle mx-1" title="Sửa">
+                                <i class="fas fa-edit"></i>
+                            </a>
+
+                            <form asp-action="DeletePost" method="post" class="d-inline" onsubmit="return confirm('Xóa sản phẩm @item.TenHH? Hành động này không thể hoàn tác!');">
+                                <input type="hidden" name="id" value="@item.MaHh" />
+                                <button type="submit" class="btn btn-sm btn-danger rounded-circle" title="Xóa">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

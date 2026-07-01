@@ -1,0 +1,95 @@
+﻿@{
+    Layout = "_LayoutCustomer";
+
+    // Lấy giá trị hiện tại từ URL để giữ trạng thái hiển thị (UX/UI)
+    var currentSort = Context.Request.Query["sort"].ToString();
+    var currentMaxPrice = Context.Request.Query["maxPrice"].ToString();
+    var currentQuery = Context.Request.Query["query"].ToString();
+}
+
+@RenderSection("BreadCum", required: false)
+
+<div class="container-fluid fruite py-5">
+    <div class="container py-5">
+        <h1 class="mb-4">WELCOME</h1>
+
+        <form asp-action="Index" asp-controller="HangHoa" method="get" id="filterForm">
+
+            <div class="row g-4">
+                <div class="col-lg-12">
+                    <div class="row g-4">
+                        <div class="col-xl-3">
+                            <div class="input-group w-100 mx-auto d-flex">
+                                <input type="search" name="query" class="form-control p-3" placeholder="Tìm kiếm sản phẩm..." value="@currentQuery" aria-describedby="search-icon-1">
+                                <button type="submit" id="search-icon-1" class="input-group-text p-3"><i class="fa fa-search"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="col-6"></div>
+
+                        <div class="col-xl-3">
+                            <div class="bg-light ps-3 py-3 rounded d-flex justify-content-between mb-4">
+                                <label for="fruits">Sắp xếp:</label>
+                                <select id="fruits" name="sort" class="border-0 form-select-sm bg-light me-3" onchange="this.form.submit()">
+                                    <option value="">Mặc định</option>
+                                    <!option value="price_asc" @(currentSort == "price_asc" ? "selected" : "")>Giá tăng dần</!option>
+                                    <!option value="price_desc" @(currentSort == "price_desc" ? "selected" : "")>Giá giảm dần</!option>
+                                    <!option value="name_az" @(currentSort == "name_az" ? "selected" : "")>Tên A->Z</!option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-3">
+                        <div class="row g-4">
+
+                            <div class="col-lg-12">
+                                @await Component.InvokeAsync("MenuLoai")
+                            </div>
+
+                            <div class="col-lg-12">
+                                <div class="mb-3">
+                                    <h4 class="mb-2">Lọc theo giá</h4>
+                                    <input type="range" class="form-range w-100" id="rangeInput" name="maxPrice"
+                                           min="0" max="300000000" step="100000"
+                                           value="@(string.IsNullOrEmpty(currentMaxPrice) ? "0" : currentMaxPrice)"
+                                           oninput="amount.value=new Intl.NumberFormat('vi-VN').format(rangeInput.value)">
+
+                                    <div class="d-flex justify-content-between">
+                                        <span>0</span>
+                                        <output id="amount" name="amount" for="rangeInput">
+                                            @(string.IsNullOrEmpty(currentMaxPrice) ? "0" : double.Parse(currentMaxPrice).ToString("#,##0"))
+                                        </output>
+                                        <span>đ</span>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100 mt-2 rounded-pill">Áp dụng giá</button>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-12">
+                                @await Component.InvokeAsync("MenuThuocTinh")
+                            </div>
+                            <div class="col-lg-12 mt-3">
+                                <button type="submit" class="btn btn-primary w-100 rounded-pill fw-bold py-2 shadow-sm">
+                                    <i class="fa fa-filter me-2"></i> Áp dụng bộ lọc
+                                </button>
+
+                                <a href="/HangHoa" class="btn btn-outline-secondary w-100 mt-2 rounded-pill btn-sm">
+                                    Bỏ chọn tất cả
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-9">
+                        <div class="row g-4 justify-content-center">
+                            @RenderBody()
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

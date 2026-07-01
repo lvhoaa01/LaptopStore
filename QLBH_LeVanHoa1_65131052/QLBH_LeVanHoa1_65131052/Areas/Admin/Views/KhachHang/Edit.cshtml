@@ -1,0 +1,81 @@
+﻿@model QLBH_LeVanHoa1_65131052.ViewModels.KhachHangVM
+@{
+    ViewData["Title"] = "Sửa Khách hàng";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<div class="card shadow mb-4">
+    <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold text-primary">Sửa: @Model.TenKH</h6>
+    </div>
+    <div class="card-body">
+        <form asp-action="Edit" method="post" enctype="multipart/form-data">
+            <input type="hidden" asp-for="MaKH" />
+            <input type="hidden" asp-for="AnhKH" />
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label>Họ tên (*)</label>
+                        <input asp-for="TenKH" class="form-control" required />
+                    </div>
+                    <div class="form-group mb-3">
+                        <label>Điện thoại (*)</label>
+                        <input asp-for="DienThoaiKH" class="form-control" required />
+                    </div>
+                    <div class="form-group mb-3">
+                        <label>Email</label>
+                        <input asp-for="EmailKH" class="form-control" />
+                    </div>
+                    <div class="form-group mb-3">
+                        <label>Mật khẩu mới (Để trống nếu không đổi)</label>
+                        <input asp-for="MatKhau" class="form-control" type="password" value="" placeholder="********" />
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label>Ngày sinh</label>
+                        <input asp-for="NgaySinh" class="form-control" type="date" />
+                    </div>
+                    <div class="form-group mb-3">
+                        <label>Giới tính</label>
+                        <select asp-for="GioiTinh" class="form-control">
+                            <option value="true">Nam</option>
+                            <option value="false">Nữ</option>
+                        </select>
+                    </div>
+                    <div class="form-group mb-3">
+                        <label>Trạng thái</label>
+                        <select asp-for="HieuLuc" class="form-control">
+                            <option value="true">Hoạt động</option>
+                            <option value="false">Đã khóa</option>
+                        </select>
+                    </div>
+                    <div class="form-group mb-3">
+                        <label>Ảnh đại diện</label>
+                        <input type="file" name="HinhAnh" class="form-control mb-2" />
+                        @if (!string.IsNullOrEmpty(Model.AnhKH))
+                        {
+                            <img src="~/Hinh/KhachHang/@Model.AnhKH" width="60" class="border rounded" />
+                        }
+                    </div>
+                    <input type="hidden" asp-for="MaXa" />
+                </div>
+
+                <div class="col-12">
+                    <div class="form-group mb-3">
+                        <label>Địa chỉ (*)</label>
+                        <textarea asp-for="DiaChiKH" class="form-control" rows="2" required></textarea>
+                        <span asp-validation-for="DiaChiKH" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-12 mt-3">
+                    <button type="submit" class="btn btn-primary">Cập nhật</button>
+                    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
